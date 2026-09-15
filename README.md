@@ -403,12 +403,6 @@ While the major pipeline stages are implemented, future work can still improve:
 
 ---
 
-## Example project summary
-
-**riskybisky** is a cybersecurity tool that combines a CLI pipeline and web dashboard to analyse container images using SBOMs, vulnerability scanning, public CVE intelligence, EPSS, KEV, and MITRE ATT&CK mappings. It transforms raw scan output into an explainable, prioritised remediation workflow by computing fix-first risk scores, surfacing top affected packages and techniques, and exporting structured and human-readable results.
-
----
-
 ## Authors
 
 **Yash Kalbhor**  
