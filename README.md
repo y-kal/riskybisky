@@ -56,7 +56,6 @@ The project is built around **open-source tools**, **public/open datasets and AP
 - Exposes results through a **web dashboard** with sorting, filtering, and drill-down views
 - Supports export features such as:
   - JSON output
-  - human-readable HTML/PDF report
   - optional ATT&CK Navigator layer file
 
 ---
@@ -100,7 +99,7 @@ Fix-First Risk Scoring
    ↓
 Remediation Prioritisation
    ↓
-Dashboard / Reports / Navigator Export
+Dashboard / Navigator Export
 ```
 
 ---
@@ -121,8 +120,6 @@ riskybisky/
 │       ├── vulns.json
 │       ├── attack_mapping.json
 │       ├── enrichment.json
-│       ├── report.html
-│       ├── report.pdf
 │       └── navigator.layer.json
 ├── digests/
 │   ├── index.json
@@ -132,8 +129,9 @@ riskybisky/
 │   ├── sbom_extract.py
 │   ├── normalize_sbom.py
 │   ├── vuln_scan.py
-│   ├── enrich.py
+│   ├── enrich_vulns.py
 │   ├── map_attack.py
+│   ├── score_vulns.py
 │   ├── export_navigator.py
 │   └── attack_common.py
 └── web/
@@ -177,7 +175,6 @@ A **fix-first** score is computed to prioritise remediation using severity, expl
 ### 8. Reporting and dashboard
 Results are exposed through:
 - structured JSON outputs
-- a human-readable HTML/PDF report
 - a dashboard with filters, sorting, and drill-down views
 - an optional ATT&CK Navigator layer export
 
