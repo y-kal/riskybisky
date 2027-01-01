@@ -389,7 +389,3 @@ npm run dev
 - [ ] Replace the current background thread with a more durable queue/worker if scan volume grows.
 - [ ] Add validation and better error messaging for scan submission.
 - [ ] Decide whether to support scan history persistence beyond file-backed jobs.
-
-```
-::contentReference[oaicite:1]{index=1}
-```
